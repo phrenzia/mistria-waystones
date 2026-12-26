@@ -7,6 +7,8 @@ function waystone_button_spots() {
     var _w = ANCHOR.screen_canvas_size.x, _bar = floor((_w - 218) / 2);
     if (_w >= 570) { return [{ x: 218 + 12, y: 1 }, { x: 218 + 12 + 32, y: 1 }]; }
     var _edge = min(_bar + 218 + 8, global[$ "__mag"] != undefined ? _w - 149 : _w);
+    var _chest = global[$ "__itemchest"];                           // the Item Chest mod adds one more to the right
+    if (_chest != undefined && _chest[$ "cfg"] != undefined && _chest.cfg.show_button) { _edge -= 32; }
     return [{ x: _edge - 60 - _bar, y: -31 }, { x: _edge - 28 - _bar, y: -31 }];
 }
 function waystone_buttons_step() {
