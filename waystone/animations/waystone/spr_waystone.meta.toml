@@ -1,0 +1,12 @@
+[meta_properties]
+asset_kind = "Animation"
+
+[asset_properties]
+frame_size = [40, 30]
+frame_len = 6
+duration = [0.5, 0.15, 0.15, 0.5, 0.15, 0.15]
+atlas = "Default"
+
+[asset_properties.offset]
+horizontal = 20.0
+vertical = 13.0
